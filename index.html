@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كافيه اللمسة - الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">☕</div>
+      <h1>كافيه اللمسة</h1>
+      <p class="tagline"><em>حيث يلتقي القهوة بالراحة</em></p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">الرئيسية</a></li>
+      <li><a href="menu.html">القائمة</a></li>
+      <li><a href="gallery.html">المعرض</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h2>مرحباً بك في <strong>كافيه اللمسة</strong></h2>
+        <p>
+          نقدّم لك أجود أنواع القهوة المختصة والمشروبات الدافئة
+          في أجواء هادئة تناسب العمل والاسترخاء.
+        </p>
+        <a href="menu.html" class="btn">تصفّح القائمة</a>
+        <a href="contact.html" class="btn btn-outline">احجز طاولتك</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <h2 class="section-title">لماذا كافيه اللمسة؟</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">🫘</div>
+          <h3>قهوة مختصة</h3>
+          <p>حبوب مختارة بعناية من مزارع إثيوبيا وكولومبيا واليمن.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🧁</div>
+          <h3>مخبوزات يومية</h3>
+          <p>كرواسان وكيك وكوكيز طازجة تُعدّ كل صباح في مطبخنا.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💻</div>
+          <h3>بيئة عمل مثالية</h3>
+          <p>واي فاي سريع وأماكن هادئة مخصصة للعمل والدراسة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opening Hours -->
+    <section class="hours-section">
+      <h2 class="section-title">أوقات العمل</h2>
+      <table class="hours-table">
+        <thead>
+          <tr>
+            <th>اليوم</th>
+            <th>الصباح</th>
+            <th>المساء</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>السبت - الخميس</td>
+            <td>07:00 - 12:00</td>
+            <td>16:00 - 23:00</td>
+            <td class="open">مفتوح</td>
+          </tr>
+          <tr>
+            <td>الجمعة</td>
+            <td>08:00 - 11:30</td>
+            <td>14:00 - 23:30</td>
+            <td class="open">مفتوح</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers-section">
+      <h2 class="section-title">عروض اليوم</h2>
+      <button id="toggleOffers" class="btn">عرض / إخفاء العروض</button>
+      <div id="offersContent">
+        <ol class="offers-list">
+          <li>قهوة مجانية مع كل إفطار يوم السبت</li>
+          <li>خصم <strong>15%</strong> على الطلبات فوق 50 ريال</li>
+          <li>اشترِ ثلاثة قهوة واحصل على الرابعة مجاناً</li>
+          <li>كيكة عيد ميلاد مجانية عند الحجز المسبق</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="video-section">
+      <h2 class="section-title">تعرّف على أجواء الكافيه</h2>
+      <p>استمتع بمشاهدة كيف نُعدّ قهوتنا المختصة يدوياً:</p>
+      <video controls width="100%" poster="media/poster.jpg">
+        <source src="media/cafe.mp4" type="video/mp4" />
+        <p>متصفحك لا يدعم الفيديو. <a href="media/cafe.mp4">تحميل الفيديو</a></p>
+      </video>
+    </section>
+
+    <!-- YouTube iframe -->
+    <section class="youtube-section">
+      <h2 class="section-title">تعلّم صنع القهوة</h2>
+      <div class="iframe-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/Z-iNAyu-ejo"
+          title="كيفية تحضير القهوة المختصة"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 كافيه اللمسة - جميع الحقوق محفوظة</p>
+      <p>المملكة العربية السعودية</p>
+      <p><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">موقعنا على خرائط غوغل</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
