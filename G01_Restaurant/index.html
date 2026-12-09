@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطعم الليث - الرئيسية</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="media/logo.png" alt="شعار مطعم الليث" onerror="this.style.display='none'" />
+      <h1>مطعم الليث</h1>
+      <p class="tagline"><em>أصالة الطعم السعودي</em></p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">الرئيسية</a></li>
+      <li><a href="menu.html">القائمة</a></li>
+      <li><a href="gallery.html">المعرض</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-content">
+        <h2>أهلاً وسهلاً بكم في <strong>مطعم الليث</strong></h2>
+        <p>نقدّم لكم أشهى الأطباق السعودية الأصيلة في أجواء مريحة وعائلية بقلب مدينة الليث.</p>
+        <a href="menu.html" class="btn">تصفّح القائمة</a>
+        <a href="contact.html" class="btn btn-outline">احجز طاولتك</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <h2 class="section-title">لماذا مطعم الليث؟</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="media/fresh.png" alt="مكونات طازجة" onerror="this.style.display='none'" />
+          <h3>مكونات طازجة</h3>
+          <p>نختار أجود المكونات الطازجة يومياً من أسواق الليث المحلية.</p>
+        </div>
+        <div class="card">
+          <img src="media/chef.png" alt="طهاة محترفون" onerror="this.style.display='none'" />
+          <h3>طهاة محترفون</h3>
+          <p>فريقنا من <strong>الطهاة المتخصصين</strong> في المطبخ السعودي الأصيل.</p>
+        </div>
+        <div class="card">
+          <img src="media/family.png" alt="أجواء عائلية" onerror="this.style.display='none'" />
+          <h3>أجواء عائلية</h3>
+          <p>مكان مناسب للعائلات والأصدقاء مع أقسام مخصصة للجميع.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Opening Hours Table -->
+    <section class="hours-section">
+      <h2 class="section-title">أوقات العمل</h2>
+      <table class="hours-table">
+        <thead>
+          <tr>
+            <th>اليوم</th>
+            <th>الغداء</th>
+            <th>العشاء</th>
+            <th>الحالة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>السبت - الخميس</td>
+            <td>12:00 - 15:30</td>
+            <td>18:00 - 23:00</td>
+            <td class="open">مفتوح</td>
+          </tr>
+          <tr>
+            <td>الجمعة</td>
+            <td>13:00 - 16:00</td>
+            <td>18:00 - 23:30</td>
+            <td class="open">مفتوح</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Special Offers List -->
+    <section class="offers-section">
+      <h2 class="section-title">عروض اليوم</h2>
+      <button id="toggleOffers" class="btn">اعرض / أخفِ العروض</button>
+      <div id="offersContent">
+        <ol class="offers-list">
+          <li>وجبة كبسة عائلية <strong>بخصم 20%</strong> كل يوم جمعة</li>
+          <li>مشروب مجاني مع كل طلب فوق 50 ريال</li>
+          <li>وجبة أطفال مجانية مع كل وجبتين للكبار</li>
+          <li>ترتيب خاص لحفلات أعياد الميلاد والمناسبات</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+      <h2 class="section-title">تعرّف على مطبخنا</h2>
+      <p>شاهد كيف نُعدّ أشهى الأطباق بأيدي طهاتنا المحترفين:</p>
+      <video controls width="100%" poster="media/poster.jpg">
+        <source src="media/kitchen.mp4" type="video/mp4" />
+        <p>متصفحك لا يدعم تشغيل الفيديو. <a href="media/kitchen.mp4">تحميل الفيديو</a></p>
+      </video>
+    </section>
+
+    <!-- YouTube Iframe -->
+    <section class="youtube-section">
+      <h2 class="section-title">مطبخنا على يوتيوب</h2>
+      <div class="iframe-wrapper">
+        <iframe
+          width="560" height="315"
+          src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          title="فيديو مطعم الليث"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 مطعم الليث - جميع الحقوق محفوظة</p>
+      <p>المملكة العربية السعودية - محافظة الليث</p>
+      <p>
+        <a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">موقعنا على خرائط غوغل</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
