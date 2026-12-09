@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كافيه اللمسة - القائمة</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">☕</div>
+      <h1>كافيه اللمسة</h1>
+      <p class="tagline"><em>حيث يلتقي القهوة بالراحة</em></p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="menu.html" class="active">القائمة</a></li>
+      <li><a href="gallery.html">المعرض</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <h2>قائمة المشروبات والمأكولات</h2>
+      <p>اكتشف تشكيلتنا من القهوة المختصة والمشروبات والحلويات</p>
+    </section>
+
+    <!-- Filter Buttons -->
+    <div class="menu-filter">
+      <button class="filter-btn active" onclick="filterMenu('all', event)">الكل</button>
+      <button class="filter-btn" onclick="filterMenu('hot', event)">مشروبات ساخنة</button>
+      <button class="filter-btn" onclick="filterMenu('cold', event)">مشروبات باردة</button>
+      <button class="filter-btn" onclick="filterMenu('food', event)">مأكولات</button>
+      <button class="filter-btn" onclick="filterMenu('sweets', event)">حلويات</button>
+    </div>
+
+    <!-- Hot Drinks -->
+    <section class="menu-section" id="sec-hot">
+      <h3 class="menu-category">☕ المشروبات الساخنة</h3>
+      <table class="menu-table">
+        <thead>
+          <tr><th>المشروب</th><th>الوصف</th><th>صغير</th><th>وسط</th><th>كبير</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cat="hot">
+            <td><strong>اسبريسو</strong></td>
+            <td>جرعة مركّزة من أجود حبوب القهوة</td>
+            <td>12 ر</td><td>—</td><td>—</td>
+          </tr>
+          <tr data-cat="hot">
+            <td><strong>كابتشينو</strong></td>
+            <td>اسبريسو مع رغوة الحليب الكريمية</td>
+            <td>16 ر</td><td>19 ر</td><td>22 ر</td>
+          </tr>
+          <tr data-cat="hot">
+            <td><strong>لاتيه</strong></td>
+            <td>اسبريسو مع حليب مبخّر ناعم</td>
+            <td>17 ر</td><td>20 ر</td><td>23 ر</td>
+          </tr>
+          <tr data-cat="hot">
+            <td><strong>قهوة عربية</strong></td>
+            <td>قهوة بالهيل والزعفران على الطريقة التقليدية</td>
+            <td>10 ر</td><td>14 ر</td><td>—</td>
+          </tr>
+          <tr data-cat="hot">
+            <td><strong>شاي إرل غري</strong></td>
+            <td>شاي بالبرغموت مع اختيار الحليب</td>
+            <td>12 ر</td><td>15 ر</td><td>18 ر</td>
+          </tr>
+          <tr data-cat="hot">
+            <td><strong>موكا</strong></td>
+            <td>اسبريسو بالشوكولاتة والحليب المبخّر</td>
+            <td>18 ر</td><td>22 ر</td><td>25 ر</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Cold Drinks -->
+    <section class="menu-section" id="sec-cold">
+      <h3 class="menu-category">🧊 المشروبات الباردة</h3>
+      <table class="menu-table">
+        <thead>
+          <tr><th>المشروب</th><th>الوصف</th><th>صغير</th><th>كبير</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cat="cold">
+            <td><strong>آيس لاتيه</strong></td>
+            <td>لاتيه مثلج بقهوة مركّزة</td>
+            <td>20 ر</td><td>25 ر</td>
+          </tr>
+          <tr data-cat="cold">
+            <td><strong>فرابتشينو</strong></td>
+            <td>مشروب قهوة مثلج مخفوق بالكريمة</td>
+            <td>24 ر</td><td>28 ر</td>
+          </tr>
+          <tr data-cat="cold">
+            <td><strong>موهيتو نعناع</strong></td>
+            <td>مشروب نعناع طازج مع الليمون والصودا</td>
+            <td>18 ر</td><td>22 ر</td>
+          </tr>
+          <tr data-cat="cold">
+            <td><strong>سموثي فراولة</strong></td>
+            <td>مزيج فراولة طازجة مع حليب اللوز</td>
+            <td>22 ر</td><td>27 ر</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Food -->
+    <section class="menu-section" id="sec-food">
+      <h3 class="menu-category">🥐 المأكولات الخفيفة</h3>
+      <table class="menu-table">
+        <thead>
+          <tr><th>الطبق</th><th>الوصف</th><th>السعر</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cat="food">
+            <td><strong>كرواسان زبدة</strong></td>
+            <td>كرواسان طازج بالزبدة الفرنسية</td>
+            <td>14 ر</td>
+          </tr>
+          <tr data-cat="food">
+            <td><strong>ساندوتش دجاج</strong></td>
+            <td>دجاج مشوي مع خضار طازجة وصوص الكافيه</td>
+            <td>28 ر</td>
+          </tr>
+          <tr data-cat="food">
+            <td><strong>بيض بنيدكت</strong></td>
+            <td>بيض مسلوق على خبز إنجليزي مع صوص هولنديز</td>
+            <td>32 ر</td>
+          </tr>
+          <tr data-cat="food">
+            <td><strong>أفوكادو توست</strong></td>
+            <td>خبز محمص مع أفوكادو وبيضة مقلية</td>
+            <td>26 ر</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Sweets -->
+    <section class="menu-section" id="sec-sweets">
+      <h3 class="menu-category">🍰 الحلويات</h3>
+      <ul class="dessert-list">
+        <li>
+          <span class="dish-name">تشيز كيك</span>
+          <span class="dish-desc">تشيز كيك نيويورك بالتوت الأزرق</span>
+          <span class="dish-price">26 ريال</span>
+        </li>
+        <li>
+          <span class="dish-name">براوني شوكولاتة</span>
+          <span class="dish-desc">براوني دافئ مع آيس كريم فانيليا</span>
+          <span class="dish-price">22 ريال</span>
+        </li>
+        <li>
+          <span class="dish-name">كوكيز لوتس</span>
+          <span class="dish-desc">كوكيز طازج بكريمة لوتس وشوكولاتة بيضاء</span>
+          <span class="dish-price">18 ريال</span>
+        </li>
+        <li>
+          <span class="dish-name">تيراميسو</span>
+          <span class="dish-desc">تيراميسو إيطالي أصيل بالقهوة والماسكاربوني</span>
+          <span class="dish-price">30 ريال</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Seasonal specials note -->
+    <section class="note-section">
+      <p><strong>ملاحظة:</strong> جميع مشروباتنا متوفرة بخيار <em>حليب النباتي</em> (شوفان، لوز، صويا) بإضافة 4 ريال.</p>
+      <p>يمكن تخصيص درجة السكر والثلج لجميع المشروبات الباردة.</p>
+    </section>
+
+    <!-- Audio ambience -->
+    <section class="audio-section">
+      <h3>استمع لأجواء كافيهنا</h3>
+      <audio controls>
+        <source src="media/cafe-ambience.mp3" type="audio/mpeg" />
+        <p>متصفحك لا يدعم تشغيل الصوت.</p>
+      </audio>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 كافيه اللمسة - جميع الحقوق محفوظة</p>
+      <p>المملكة العربية السعودية</p>
+      <p><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">موقعنا على خرائط غوغل</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

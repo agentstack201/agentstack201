@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كافيه اللمسة - المعرض</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">☕</div>
+      <h1>كافيه اللمسة</h1>
+      <p class="tagline"><em>حيث يلتقي القهوة بالراحة</em></p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="menu.html">القائمة</a></li>
+      <li><a href="gallery.html" class="active">المعرض</a></li>
+      <li><a href="contact.html">تواصل معنا</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <h2>معرض الصور</h2>
+      <p>استمتع بمشاهدة مشروباتنا وأجواء الكافيه</p>
+    </section>
+
+    <!-- Filter -->
+    <div class="gallery-filter">
+      <button class="filter-btn active" onclick="filterGallery('all', event)">الكل</button>
+      <button class="filter-btn" onclick="filterGallery('drinks', event)">المشروبات</button>
+      <button class="filter-btn" onclick="filterGallery('place', event)">المكان</button>
+      <button class="filter-btn" onclick="filterGallery('food', event)">المأكولات</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gallery-item" data-cat="drinks" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#6b4226;">
+          <span>☕</span>
+        </div>
+        <img src="media/latte.jpg" alt="لاتيه آرت" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>لاتيه آرت</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="drinks" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#3c1e0e;">
+          <span>🫖</span>
+        </div>
+        <img src="media/espresso.jpg" alt="اسبريسو مزدوج" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>اسبريسو مزدوج</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="drinks" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#2c5f2e;">
+          <span>🧃</span>
+        </div>
+        <img src="media/matcha.jpg" alt="ماتشا لاتيه" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>ماتشا لاتيه</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="drinks" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#8b1a1a;">
+          <span>🫧</span>
+        </div>
+        <img src="media/frappe.jpg" alt="فرابتشينو كراميل" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>فرابتشينو كراميل</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="place" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#4a3728;">
+          <span>🛋️</span>
+        </div>
+        <img src="media/interior1.jpg" alt="منطقة الجلوس الرئيسية" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>منطقة الجلوس الرئيسية</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="place" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#2d3a2e;">
+          <span>🌿</span>
+        </div>
+        <img src="media/interior2.jpg" alt="الركن الأخضر" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>الركن الأخضر</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="food" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#c8963e;">
+          <span>🥐</span>
+        </div>
+        <img src="media/croissant.jpg" alt="كرواسان طازج" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>كرواسان طازج</p></div>
+      </div>
+
+      <div class="gallery-item" data-cat="food" onclick="openLightbox(this)">
+        <div class="gallery-placeholder" style="background:#5a3030;">
+          <span>🍰</span>
+        </div>
+        <img src="media/cake.jpg" alt="تشيز كيك" onerror="this.style.display='none'" />
+        <div class="gallery-overlay"><p>تشيز كيك</p></div>
+      </div>
+
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <span class="lightbox-close">&times;</span>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- About Section -->
+    <section class="story-section">
+      <h2 class="section-title">قصتنا</h2>
+      <div class="story-grid">
+        <div class="story-text">
+          <p>
+            بدأت <strong>كافيه اللمسة</strong> كحلم صغير في عام 2020،
+            عندما قرّر مؤسسونا تقديم تجربة قهوة مختلفة تجمع
+            <em>الأصالة بالحداثة</em>.
+          </p>
+          <p>
+            نؤمن أن كل كوب قهوة هو <b>لحظة راحة مستحقة</b>،
+            لذلك نولي اهتماماً بالغاً لكل تفصيل بدءاً من اختيار الحبوب
+            حتى تقديم الكوب.
+          </p>
+          <p>
+            انضم إلينا واكتشف سرّ القهوة المثالية!
+            <a href="https://www.sca.coffee" target="_blank" rel="noopener noreferrer">تعرّف على القهوة المختصة</a>
+          </p>
+        </div>
+        <div class="story-facts">
+          <ul class="facts-list">
+            <li>تأسّسنا عام <strong>2020</strong></li>
+            <li>أكثر من <strong>40</strong> مشروباً في القائمة</li>
+            <li>نستخدم حبوباً من <strong>12</strong> دولة</li>
+            <li>تقييم <strong>4.9 / 5</strong> على التطبيقات</li>
+            <li>أكثر من <strong>500</strong> زبون يومياً</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2026 كافيه اللمسة - جميع الحقوق محفوظة</p>
+      <p>المملكة العربية السعودية</p>
+      <p><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">موقعنا على خرائط غوغل</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
